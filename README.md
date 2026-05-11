@@ -20,7 +20,6 @@ This application and its source code are intended solely for use by authorized u
 - Users are responsible for securing their device and data. The app does not provide cloud backup or remote data recovery.
 
 
-
 **End User Notice:**
 - This app is not intended for public distribution or commercial use.
 - Only authorized users should install and use this app.
